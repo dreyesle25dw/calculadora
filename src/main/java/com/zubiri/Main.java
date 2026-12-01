@@ -2,7 +2,10 @@ package com.zubiri;
 
 public final class Main {
 
+    /** Primer número utilizado en las operaciones. */
     private static final int PRIMER_NUMERO = 10;
+
+    /** Segundo número utilizado en las operaciones. */
     private static final int SEGUNDO_NUMERO = 5;
 
     private Main() {
